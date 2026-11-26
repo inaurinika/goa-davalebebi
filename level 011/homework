@@ -1,0 +1,159 @@
+# taxi
+
+income = 0
+completed = 0
+cancelled = 0
+total_km = 0
+total_fare = 0
+rides = []
+
+while True:
+    print("\n======= TAXI SYSTEM =======")
+    print("1. მგზავრობის შეკვეთა")
+    print("2. შემოსავლის ნახვა")
+    print("3. მგზავრობების სტატისტიკა")
+    print("4. გასვლა")
+    print("===========================")
+
+    choice = input("აირჩიეთ მოქმედება: ")
+
+
+    if choice == "1":
+
+        
+        while True:
+            try:
+                distance = float(input("შეიყვანეთ მანძილი (კმ): "))
+                if distance > 0:
+                    break
+                else:
+                    print("მანძილი უნდა იყოს დადებითი!")
+            except ValueError:
+                print("შეიყვანეთ სწორი რიცხვი!")
+
+        
+        while True:
+            try:
+                passengers = int(input("მგზავრების რაოდენობა (1-4): "))
+                if 1 <= passengers <= 4:
+                    break
+                else:
+                    print("მგზავრების რაოდენობა უნდა იყოს 1-დან 4-მდე!")
+            except ValueError:
+                print("შეიყვანეთ მთელი რიცხვი!")
+
+        
+        while True:
+            night = input("ღამის მგზავრობა? (yes/no): ").lower()
+            if night == "yes" or night == "no":
+                break
+            else:
+                print("შეიყვანეთ მხოლოდ yes ან no!")
+
+        
+        base_fare = 2.50
+        distance_fare = distance * 0.70
+        subtotal = base_fare + distance_fare
+
+        passenger_fee = 0
+        if passengers >= 3:
+            passenger_fee = 3.00
+
+        before_night = subtotal + passenger_fee
+
+        night_fee = 0
+        if night == "yes":
+            night_fee = before_night * 0.20
+
+        fare = round(before_night + night_fee, 2)
+
+        
+        print("\n====== მგზავრობის დეტალები ======")
+        print("მანძილი:", distance, "კმ")
+        print("მგზავრების რაოდენობა:", passengers)
+        print("ღამის მგზავრობა:", "დიახ" if night == "yes" else "არა")
+        print("საბაზისო საფასური:", base_fare, "ლარი")
+        print("მანძილის ღირებულება:", round(distance_fare, 2), "ლარი")
+        print("მგზავრების დანამატი:", passenger_fee, "ლარი")
+        print("ღამის დანამატი:", round(night_fee, 2), "ლარი")
+        print("საბოლოო საფასური:", fare, "ლარი")
+        print("=================================")
+
+        
+        while True:
+            confirm = input("დაადასტურებთ მგზავრობას? (yes/no): ").lower()
+
+            if confirm == "yes":
+                income = round(income + fare, 2)
+                total_fare = round(total_fare + fare, 2)
+                total_km = round(total_km + distance, 2)
+                completed += 1
+                rides.append(fare)
+
+                print("მგზავრობა წარმატებით დასრულდა!")
+                break
+
+            elif confirm == "no":
+                cancelled += 1
+                print("მგზავრობა გაუქმდა.")
+                break
+
+            else:
+                print("შეიყვანეთ მხოლოდ yes ან no!")
+
+    
+    elif choice == "2":
+        print("\n====== მძღოლის შემოსავალი ======")
+        print("მთლიანი შემოსავალი:", income, "ლარი")
+        print("დასრულებული მგზავრობები:", completed)
+
+        if completed > 0:
+            average = income / completed
+            print("საშუალო საფასური:", round(average, 2), "ლარი")
+        else:
+            print("დასრულებული მგზავრობები ჯერ არ არსებობს.")
+
+    
+    elif choice == "3":
+        print("\n====== მგზავრობების სტატისტიკა ======")
+        print("დასრულებული მგზავრობები:", completed)
+        print("გაუქმებული მგზავრობები:", cancelled)
+        print("საერთო მანძილი:", total_km, "კმ")
+        print("მძღოლის შემოსავალი:", income, "ლარი")
+
+        if completed > 0:
+            average = income / completed
+            print("საშუალო საფასური:", round(average, 2), "ლარი")
+            print("ყველაზე ძვირი მგზავრობა:", max(rides), "ლარი")
+
+            # დამატებითი გამოწვევა
+            print("\n====== მგზავრობების ისტორია ======")
+
+            for i in range(len(rides)):
+                print("მგზავრობა №" + str(i + 1) + ":",
+                      rides[i], "ლარი")
+
+            print("ყველაზე იაფი მგზავრობა:", min(rides), "ლარი")
+
+            expensive_count = 0
+            for fare in rides:
+                if fare > 20:
+                    expensive_count += 1
+
+            print("20 ლარზე მეტი ღირებულების მგზავრობები:",
+                  expensive_count)
+
+        else:
+            print("სტატისტიკის გამოსათვლელად დასრულებული მგზავრობა არ არსებობს.")
+
+    
+    elif choice == "4":
+        print("\nprogram ended.")
+        print("დასრულებული მგზავრობები:", completed)
+        print("გაუქმებული მგზავრობები:", cancelled)
+        print("მთლიანი შემოსავალი:", income, "ლარი")
+        print("გმადლობთ სარგებლობისთვის!")
+        break
+
+    else:
+        print("არასწორი არჩევანი! აირჩიე 1, 2, 3 ან 4.")

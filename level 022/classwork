@@ -1,0 +1,27 @@
+# N1
+
+person = {
+
+    "name":"nika",
+
+    "age": 14,
+
+    "city":"tbilisi",
+
+    "hobby": "Programming",
+
+    "favorite_color": "black"
+
+
+}
+
+# დაბეჭდე ყველა
+print(person)
+# დაბეჭდე მხოლდ კეი
+print(person.keys())
+# დაბეჭდე მხოლოდ ღირებულებები
+print(preson.value())
+# დაბეჭდე ყველა კეი და ღირებულებები
+for key, value in person.items():
+
+    print(key, ":", value)

@@ -1,0 +1,32 @@
+# n2
+# fruits = ("apple", "banana", "orange", "kiwi", "mango", "grape")
+
+# print(fruits[0])
+# print(fruits[2])
+# print(fruits[-1])
+
+# print(len(fruits))
+#N3
+# students = ("Nika", "Giorgi", "Luka", "Data", "Saba")
+
+# name = input("Enter student name: ")
+
+# if name in students:
+#     print("Student found")
+# else:
+#     print("Student not found")
+#N4
+# numbers = (5, 10, 15, 10, 20, 10, 25)
+
+# number = int(input("Enter a number: "))
+
+# print(numbers.count(number))
+# print(numbers.index(number))
+#N5
+# cities = ("Tbilisi", "Batumi", "Kutaisi", "Rustavi", "Gori", "Zugdidi")
+
+# print(cities[0:3])
+
+# print(cities[-3:])
+
+# print(cities)

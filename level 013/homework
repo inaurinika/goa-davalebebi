@@ -1,0 +1,70 @@
+#N1
+number = 123675312354
+digit = 2
+
+count = 0
+temp = number
+
+# თუ რიცხვი 0-ია
+if temp == 0 and digit == 0:
+  count = 1
+
+while temp > 0:
+  last_digit = temp % 10 
+  if last_digit == digit:
+    count += 1
+  temp = temp // 10  
+
+print(f"ციფრი {digit} დიდ რიცხვში გვხვდება {count}-ჯერ.")
+
+#N2
+number = 360
+divisor = 2
+
+print(f"{number}-ის მარტივი მამრავლებვია:")
+while number > 1:
+  if number % divisor == 0:
+    print(divisor, end=" ")
+    number = number // divisor
+  else:
+    divisor += 1
+print()
+
+#N3
+
+limit = 100
+a = 0
+b = 1
+
+print(f"ფიბონაჩის რიცხვები {limit}-ზე ნაკლები:")
+while a < limit:
+  print(a, end=" ")
+  next_val = a + b
+  a = b
+  b = next_val
+print()
+
+
+#N4
+numbers = [4, 17, 2, 9, 31, 6]
+
+max_val = numbers[0]
+min_val = numbers[0]
+
+for n in numbers:
+  if n > max_val:
+    max_val = n
+  if n < min_val:
+    min_val = n
+
+print(f"უდიდესი: {max_val}, უმცირესი: {min_val}")
+
+#N5
+
+numbers = [1, 2, 3, 4, 5]
+
+n = len(numbers)
+for i in range(n // 2):
+  numbers[i], numbers[n - 1 - i] = numbers[n - 1 - i], numbers[i]
+
+print("შებრუნებული მასივი:", numbers)

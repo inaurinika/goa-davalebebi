@@ -1,0 +1,81 @@
+#N2
+
+numbers = [12, 45, 7, 89, 33]
+
+print("პირველი ელემენტი:", numbers[0])
+print("ბოლო ელემენტი:", numbers[-1])
+print("მესამე ელემენტი:", numbers[2])
+
+print("\nსიის ყველა ელემენტი ციკლით:")
+for num in numbers:
+  print(num)
+
+user_num = int(input("\nშეიყვანეთ რიცხვი: "))
+if user_num in numbers:
+  print("ეს რიცხვი ემთხვევა სიის ერთ-ერთ ელემენტს!")
+else:
+  print("ეს რიცხვი სიაში არ არის.")
+
+
+
+#N3
+scores = [45, 78, 50, 32, 90, 60]
+
+print("ყველა ქულა:")
+for score in scores:
+  print(score)
+
+passed = 0
+failed = 0
+
+for score in scores:
+  if score >= 50:
+    passed += 1
+  else:
+    failed += 1
+
+print(f"\n50 ან მეტი ქულა მიიღო: {passed} მოსწავლემ")
+print(f"50-ზე ნაკლები ქულა მიიღო: {failed} მოსწავლემ")
+
+#N4
+
+numbers = []
+for i in range(7):
+  n = int(input(f"შეიყვანეთ რიცხვი #{i+1}: "))
+  numbers.append(n)
+
+print("\nყველა შეყვანილი რიცხვი:", numbers)
+
+positive = 0
+negative = 0
+zeros = 0
+
+for n in numbers:
+  if n > 0:
+    positive += 1
+  elif n < 0:
+    negative += 1
+  else:
+    zeros += 1
+
+print(f"დადებითი რიცხვების რაოდენობა: {positive}")
+print(f"უარყოფითი რიცხვების რაოდენობა: {negative}")
+print(f"ნულის ტოლი რიცხვების რაოდენობა: {zeros}")
+
+#N5
+
+movies = ["Inception", "Interstellar", "The Dark Knight"]
+
+print("ფილმების სია:")
+for movie in movies:
+  print(movie)
+
+new_movie = input("\nშეიყვანეთ ახალი ფილმის სახელი: ")
+movies.append(new_movie)
+print("განახლებული სია:", movies)
+
+index = int(input("\nშეიყვანეთ ინდექსი: "))
+if 0 <= index < len(movies):
+  print(f"ამ ინდექსზე მდებარე ფილმია: {movies[index]}")
+else:
+  print("არასწორი ინდექსი!")

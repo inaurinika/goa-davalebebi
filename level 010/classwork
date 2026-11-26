@@ -1,0 +1,54 @@
+
+
+
+
+#თქვენი დავალებაა დაითალოთ რამდენჯერ შეეშალა მომხმარებელს პაროლი და თუ შეცდომების რაოდენობა გაუტოლდება 3 უნდა შეწყვიტოთ პროგრამა.
+#Create a program that calculates student grades.
+
+# num_students = int(input("how many students? "))
+# passed_count = 0
+# failed_count = 0
+# for i in range (1, num_students + 1)
+#   score = int(input(f"stident {i} score: "))
+# if 90<= score <=100
+#    print("grade: A")
+# elif 80 <= score <=89:
+#     print("Grade: B")
+# elif 70 <= score <=79 :
+#     print("Grade: C")
+# elif 60 <= score <=69 :
+#     print("grade: D")
+# elif 0 <= score <=69:
+#     print("Grade: F")
+# else:
+#     print("Invavlid score must be between 0-100")
+# if score >= 60:
+#     passed_count += 1
+# else:
+#     failed_count += 1
+
+
+
+
+
+   
+
+
+# #Create a simple ATM simulator that allows users to withdraw money from their bank account.
+
+# balance = 500.0
+# print("====== ATM SYSTEM =======")
+# print(f"current balance: (int(balance)) GEL")
+
+# amount = float(input("enter withdrawal amount: "))
+
+# if amount == 0:
+#     print("ATM session ended.")
+#     elif amount < 0:
+#         print("invalid amount")
+#         elif amount > balance:
+#             print("you dont have enough money")
+#             else:
+#                 balance -= amount
+#                 print('Withdrawal succesful')
+#                 print(f"Remaining balance: (int(balance)) Gel")

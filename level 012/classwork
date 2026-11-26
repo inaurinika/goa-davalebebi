@@ -1,0 +1,30 @@
+# დავალება 1 
+
+name = input("შეიყვანეთ სახელი: ")
+surname = input("შეიყვანეთ გვარი: ")
+age = int(input("შეიყვანეთ ასაკი: "))
+favorite_color = input("შეიყვანეთ საყვარელი ფერი: ")
+
+
+user_info = [name, surname, age, favorite_color]
+print("შექმნილი სია (user_info):", user_info)
+
+
+# დავალება 2 
+names_list = ["გიორგი", "ლუკა", "ნიკა", "საბა", "ანასტასია", "მარიამი", "ელენე", "დაჩი", "ალექსანდრე", "ბარბარე"]
+
+print("საწყისი სახელების სია:", names_list)
+
+# 3 მათგანი პროგრამულად ჩავანაცვლოთ სხვა სახელებით
+names_list[0] = "გიორგი-მარიამი"
+names_list[3] = "დავითი"
+names_list[7] = "ნიკოლოზი"
+
+print("განახლებული სახელების სია:", names_list)
+
+
+# დავალება 3 
+
+print("სიის ელემენტები for ციკლის გამოყენებით:")
+for name_item in names_list:
+    print(name_item)

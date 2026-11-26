@@ -1,0 +1,10 @@
+# # N1
+
+
+# names = ["Saba", "NIka", "Saba", "Giorgi", "Nia", "Mariami", "Nia", "Saba", "Lasha", "Levani"]
+# Saba_count = 0 
+# for name in names :
+#     if name == "Saba" :
+#         Saba_count += 1
+# print(names)
+# print(Saba_count)

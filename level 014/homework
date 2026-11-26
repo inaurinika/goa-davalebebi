@@ -1,0 +1,131 @@
+# #N2
+# number = int(input("შეიყვანეთ მთელი დადებითი რიცხვი: "))
+
+# temp = number
+# digit_count = 0
+# digit_sum = 0
+# even_count = 0
+# odd_count = 0
+
+# if temp == 0:
+#   digit_count = 1
+#   even_count = 1
+# else:
+#   while temp > 0:
+#     digit = temp % 10
+#     digit_count += 1
+#     digit_sum += digit
+
+#     if digit % 2 == 0:
+#       even_count += 1
+#     else:
+#       odd_count += 1
+
+#     temp = temp // 10
+
+# if digit_sum % 2 == 0:
+#   sum_parity = "ლუწი"
+# else:
+#   sum_parity = "კენტი"
+
+# print(f"\nციფრების რაოდენობა: {digit_count}")
+# print(f"ციფრების ჯამი: {digit_sum}")
+# print(f"ლუწი ციფრების რაოდენობა: {even_count}")
+# print(f"კენტი ციფრების რაოდენობა: {odd_count}")
+# print(f"ციფრების ჯამი არის: {sum_parity}")
+
+# # #N3
+# max_val = None
+# min_val = None
+# positive_count = 0
+# negative_count = 0
+# zero_count = 0
+# total_sum = 0
+
+# for i in range(15):
+#   num = float(input(f"შეიყვანეთ რიცხვი #{i+1}: "))
+
+#   if i == 0:
+#     max_val = num
+#     min_val = num
+#   else:
+#     if num > max_val:
+#       max_val = num
+#     if num < min_val:
+#       min_val = num
+
+#   if num > 0:
+#     positive_count += 1
+#   elif num < 0:
+#     negative_count += 1
+#   else:
+#     zero_count += 1
+
+#   total_sum += num
+
+# average = total_sum / 15
+
+# if average > 0:
+#   avg_type = "დადებითი"
+# elif average < 0:
+#   avg_type = "უარყოფითი"
+# else:
+#   avg_type = "ნულის ტოლი"
+
+# print(f"\nუდიდესი რიცხვი: {max_val}")
+# print(f"უმცირესი რიცხვი: {min_val}")
+# print(f"დადებითი რიცხვების რაოდენობა: {positive_count}")
+# print(f"უარყოფითი რიცხვების რაოდენობა: {negative_count}")
+# print(f"ნულის ტოლი რიცხვების რაოდენობა: {zero_count}")
+# print(f"საშუალო არითმეტიკული: {average}")
+# print(f"საშუალო არითმეტიკული არის: {avg_type}")
+
+# #N4
+# secret_number = 37
+# max_attempts = 7
+# guessed = False
+
+# print("გამოიცანით საიდუმლო რიცხვი (1-დან 100-მდე). გაქვთ 7 მცდელობა.")
+
+# for attempt in range(1, max_attempts + 1):
+#   guess = int(input(f"\nმცდელობა #{attempt}: შეიყვანეთ რიცხვი: "))
+
+#   if guess == secret_number:
+#     print(f"გილოცავთ! თქვენ გამოიცანით საიდუმლო რიცხვი {attempt} მცდელობაში!")
+#     guessed = True
+#     break
+#   elif guess < secret_number:
+#     print("საიდუმლო რიცხვი უფრო დიდია.")
+#   else:
+#     print("საიდუმლო რიცხვი უფრო პატარაა.")
+
+# if not guessed:
+#   print(f"\nთამაში დასრულდა! თქვენ ამოგეწურათ მცდელობები. სწორი პასუხი იყო: {secret_number}")
+
+#   #N5
+
+start = int(input("შეიყვანეთ საწყისი რიცხვი: "))
+end = int(input("შეიყვანეთ საბოლოო რიცხვი: "))
+
+fizz_count = 0
+buzz_count = 0
+fizzbuzz_count = 0
+
+print("შედეგები:")
+for num in range(start, end + 1):
+  if num % 3 == 0 and num % 5 == 0:
+    print("FizzBuzz")
+    fizzbuzz_count += 1
+  elif num % 3 == 0:
+    print("Fizz")
+    fizz_count += 1
+  elif num % 5 == 0:
+    print("Buzz")
+    buzz_count += 1
+  else:
+    print(num)
+
+print(f"სტატისტიკა:")
+print(f"Fizz-ის რაოდენობა: {fizz_count}")
+print(f"Buzz-ის რაოდენობა: {buzz_count}")
+print(f"FizzBuzz-ის რაოდენობა: {fizzbuzz_count}")

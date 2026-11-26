@@ -1,0 +1,35 @@
+# # N2
+# shopping_list = ["Bread", "Milk", "Eggs", "Cheese", "Apples"]
+
+# product = input("Enter a new product: ")
+
+# shopping_list.append(product)
+
+# print(shopping_list)
+
+# #N3
+# students = ["Nika", "Giorgi", "Ana", "Luka", "Mariam"]
+
+# students.sort()
+
+# print(students)
+
+# #N4
+# animals = ["Dog", "Cat", "Lion", "Tiger", "Bear", "Wolf"]
+
+# animal = input("Which animal do you want to remove? ")
+
+# animals.remove(animal)
+
+# print(animals)
+
+# #N5
+# numbers = [10, 20, 30, 40, 50]
+
+# numbers.pop()
+
+# numbers.insert(2, 100)
+
+# numbers.reverse()
+
+# print(numbers)

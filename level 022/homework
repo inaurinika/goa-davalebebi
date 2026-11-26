@@ -1,0 +1,59 @@
+#N2
+# phone = {
+#     "brand": "Samsung",
+#     "model": "S24",
+#     "price": 2500,
+#     "color": "Black",
+#     "memory": "256GB"
+# }
+
+# new_phone = phone.copy()
+
+# new_phone["model"] = "S25"
+# new_phone["price"] = 3000
+
+# print(phone)
+# print(new_phone)
+#N3
+# game = {
+#     "name": "GTA 5",
+#     "genre": "Action",
+#     "year": 2013,
+#     "developer": "Rockstar Games",
+#     "platform": "PC"
+# }
+
+# game.update({
+#     "price": 60,
+#     "rating": 9,
+#     "mode": "Single Player"
+# })
+
+# print(game)
+#n4
+# countries = {
+#     "Georgia": "Tbilisi",
+#     "France": "Paris",
+#     "Germany": "Berlin",
+#     "Italy": "Rome",
+#     "Japan": "Tokyo"
+# }
+
+# for country in countries:
+#     print(country, countries[country])
+
+# print(countries["Georgia"])
+#N5
+# scores = {
+#     "Nika": 95,
+#     "Giorgi": 75,
+#     "Luka": 88,
+#     "Data": 60,
+#     "Saba": 90
+# }
+
+# for student in scores:
+#     if scores[student] > 80:
+#         print(student)
+
+# print(len(scores))

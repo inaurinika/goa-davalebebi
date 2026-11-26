@@ -1,0 +1,51 @@
+#N2
+# fruits = {"apple", "banana", "orange", "kiwi", "mango", "grape"}
+
+# new_fruit = input("Enter a new fruit: ")
+
+# fruits.add(new_fruit)
+
+# print(fruits)
+#N3
+# students = {"Nika", "Giorgi", "Luka", "Data", "Saba"}
+
+# name = input("Enter student name: ")
+
+# if name in students:
+#     print("Student found")
+# else:
+#     print("Student not found")
+#N4
+# numbers = {5, 10, 15, 20, 25, 30, 35}
+
+# number = int(input("Enter a number: "))
+
+# if number in numbers:
+#     numbers.remove(number)
+#     print("Number removed")
+# else:
+#     print("Number not found")
+
+# print(numbers)
+#N5
+# animals = {"dog", "cat", "lion", "tiger", "elephant", "wolf"}
+
+# print(len(animals))
+
+# new_animal = input("Enter a new animal: ")
+
+# animals.add(new_animal)
+
+# print(animals)
+# print(len(animals))
+#N6
+# colors = {"red", "blue", "green", "yellow", "black"}
+
+# color1 = input("Enter first color: ")
+# color2 = input("Enter second color: ")
+
+# print(color1 in colors)
+# print(color2 in colors)
+
+
+# codewarsebi gavakete

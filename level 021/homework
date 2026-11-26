@@ -1,0 +1,79 @@
+#N2
+# def my_map(numbers, function):
+#     result = []
+
+#     for i in numbers:
+#         result.append(function(i))
+
+#     return result
+
+
+# def multiply(number):
+#     return number * 2
+
+
+# def square(number):
+#     return number ** 2
+
+
+# numbers = [1, 2, 3, 4, 5]
+
+# print(my_map(numbers, multiply))
+# print(my_map(numbers, square))
+#N3
+# def my_filter(numbers, function):
+#     result = []
+
+#     for i in numbers:
+#         if function(i):
+#             result.append(i)
+
+#     return result
+
+
+# def even(number):
+#     return number % 2 == 0
+
+
+# def greater(number):
+#     return number > 10
+
+
+# numbers = [2, 5, 8, 12, 15, 20, 3]
+
+# print(my_filter(numbers, even))
+# print(my_filter(numbers, greater))
+#N4
+# add = lambda a, b: a + b
+
+# num1 = int(input("Enter first number: "))
+# num2 = int(input("Enter second number: "))
+
+# print(add(num1, num2))
+ #N5
+# word_length = lambda word: len(word)
+
+# words = ["apple", "banana", "orange", "school", "computer"]
+
+# for i in words:
+#     print(i, word_length(i))
+#N6
+# square = lambda number: number ** 2
+
+# for i in range(5):
+#     number = int(input("Enter a number: "))
+#     print(square(number))
+# #N7
+# maximum = lambda a, b: a if a > b else b
+
+# num1 = int(input("Enter first number: "))
+# num2 = int(input("Enter second number: "))
+
+# print(maximum(num1, num2))
+#N8
+# first_letter = lambda word: word[0]
+
+# words = ["apple", "banana", "orange", "school", "computer"]
+
+# for i in words:
+#     print(first_letter(i))
